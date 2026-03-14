@@ -1,13 +1,6 @@
 import numpy as np
 
-def monte_carlo():
-
-    S_0 = 10
-    sigma = 0.2
-    T = 1
-    K = 10
-    r = 0.02
-    N = 1_000_000
+def monte_carlo(S_0, sigma, T, K, r, N):
 
     np.random.seed(42)
 
@@ -19,7 +12,14 @@ def monte_carlo():
     return price
 
 def main():
-    print(monte_carlo())
+    S_0 = 10
+    sigma = 0.2
+    T = 1
+    K = 10
+    r = 0.02
+    N = 1_000_000
+
+    print(monte_carlo(S_0, sigma, T, K, r, N))
     return 0
 
 if __name__ == "__main__":

@@ -1,11 +1,16 @@
-
+# Monte Carlo Option Pricing
 
 ## Prerequisties
 
 Install uv:
 
-```pip install uv```
+### Pip
+```
+pip install uv
+```
 
 ## Usage
 
-```uv run python main.py```
+```
+uv run python main.py
+```
